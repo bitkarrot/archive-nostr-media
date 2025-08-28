@@ -13,8 +13,8 @@ import (
 
 func main() {
 	// Configuration
-	jsonFile := "hivetalk-kind1.json"
-	outputDir := "downloaded_media"
+	jsonFile := "bk_events_damus_2MAY2022_8JUN2023.json"
+	outputDir := "downloaded_media_2022-05-02_2023-06-08"
 	urlPattern := `https://[^\s"]+\.(jpg|jpeg|png|gif|webp|bmp|svg|tiff|mp4|mov|avi|mkv|webm|m4v)`
 
 	// Create output directory
