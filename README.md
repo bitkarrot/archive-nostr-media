@@ -1,4 +1,4 @@
-# archive-nostrnotes
+# archive-nostr-media
 
 Download notes and media from Nostr notes using nak
 
